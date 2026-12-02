@@ -1,0 +1,8 @@
+{
+  "name": "Remix MedAgent",
+  "description": "An explainable clinical AI framework for clinical documentation and ICD-11 coding with medical evidence retrieval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

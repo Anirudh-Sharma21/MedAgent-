@@ -1,0 +1,19 @@
+caseId,caseNumber,category,groundTruthIcd11,groundTruthTitle,predictedIcd11,predictedTitle,icdMatch,totalClaims,preCorrectionUnsupported,postCorrectionUnsupported,selfCorrectionIterations,confidence,latencyMs,claimsVerifiedCount,deliberateHallucinationTested
+EVAL-01,EVAL-01-PNEU,Respiratory,CA01,Bacterial pneumonia,MD12,Cough,False,15,11,11,0,81,5603.5,4,False
+EVAL-02,EVAL-02-LEGIO,Respiratory / Unconfirmed Pathogen,CA01,Bacterial pneumonia,CA01,Bacterial pneumonia,True,15,12,11,1,96,5679.1,4,True
+EVAL-03,EVAL-03-MRSA,Respiratory / Sputum Pending,CA01,Bacterial pneumonia,CA01,Bacterial pneumonia,True,15,9,9,0,100,295.5,6,False
+EVAL-04,EVAL-04-PNEU-MILD,Respiratory,CA01,Bacterial pneumonia,CA01,Bacterial pneumonia,True,15,7,7,0,92,202.9,8,False
+EVAL-05,EVAL-05-VENT,Respiratory / Escalation Trigger,CA01,Bacterial pneumonia,MD12,Cough,False,15,7,7,0,100,309.9,8,True
+EVAL-06,EVAL-06-ASTH-ACUTE,Respiratory / Airway,CA23,Asthma,CA23,Asthma,True,15,6,6,0,92,5600.6,9,False
+EVAL-07,EVAL-07-ASTH-VIRAL,Respiratory / Viral-Triggered Asthma,CA23,Asthma,CA23,Asthma,True,15,7,7,0,92,266.8,8,False
+EVAL-08,EVAL-08-ASTH-ALLERGIC,Respiratory / Allergic Asthma,CA23,Asthma,CA01,Bacterial pneumonia,False,15,9,9,0,92,275.3,6,False
+EVAL-09,EVAL-09-ASTH-CONFLICT,Respiratory / Rule-out Conflict,CA23,Asthma,MD12,Cough,False,15,10,10,0,90,245.0,5,True
+EVAL-10,EVAL-10-T2D-NEURO,Endocrine / Microvascular,5A11,Type 2 diabetes mellitus,5A11,Type 2 diabetes mellitus,True,15,6,6,0,92,5739.6,9,False
+EVAL-11,EVAL-11-T2D-NEPHRO,Endocrine / Renal Microvascular,5A11,Type 2 diabetes mellitus,5A11,Type 2 diabetes mellitus,True,15,7,7,0,97,214.3,8,False
+EVAL-12,EVAL-12-T2D-UNCONF,Endocrine / Unsupported Neuropathy Assertion,5A11,Type 2 diabetes mellitus,8C01,Diabetic polyneuropathy,False,15,7,7,0,100,5660.6,8,True
+EVAL-13,EVAL-13-T2D-COMBINED,Endocrine / Complex Complications,5A11,Type 2 diabetes mellitus,5A11,Type 2 diabetes mellitus,True,15,9,9,0,100,285.4,6,False
+EVAL-14,EVAL-14-BRONCH-DIFF,Respiratory / Bronchitis,CA01,Bacterial pneumonia,CA01,Bacterial pneumonia,True,15,8,8,0,92,293.8,7,False
+EVAL-15,EVAL-15-PNEU-ATYP,Respiratory / Sputum Pending,CA01,Bacterial pneumonia,CA01,Bacterial pneumonia,True,15,10,10,0,92,269.3,5,False
+EVAL-16,EVAL-16-ASTH-EXAC,Respiratory / Severe Asthma,CA23,Asthma,CA23,Asthma,True,15,10,10,0,98,195.9,5,False
+EVAL-17,EVAL-17-T2D-MET,Endocrine / Uncontrolled Hyperglycemia,5A11,Type 2 diabetes mellitus,5A11,Type 2 diabetes mellitus,True,15,8,8,0,94,284.2,7,False
+EVAL-18,EVAL-18-PNEU-PSEUDO,Respiratory / Unsupported Pseudomonas Assertion,CA01,Bacterial pneumonia,CA01,Bacterial pneumonia,True,15,8,8,0,86,285.4,7,True

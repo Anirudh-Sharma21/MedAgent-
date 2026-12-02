@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+
+# ICD-11 online lookup cache
+server/data/icd11/.online_cache.json
+server/data/corpus/.pubmed_cache.json

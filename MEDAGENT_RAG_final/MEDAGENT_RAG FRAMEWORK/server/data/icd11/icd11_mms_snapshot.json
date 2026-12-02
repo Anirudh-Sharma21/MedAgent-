@@ -1,0 +1,95 @@
+{
+  "entities": {
+    "CA01": {
+      "code": "CA01",
+      "title": "Bacterial pneumonia",
+      "definition": "Infection of the lung parenchyma caused by bacteria, characterized by acute cough, fever, purulent sputum, and alveolar exudation manifested as focal consolidation on chest imaging.",
+      "hierarchy": {
+        "chapter": "12 Diseases of the respiratory system",
+        "block": "Infections of the respiratory tract (CA00-CA0Z)",
+        "category": "Pneumonia (CA00-CA04)",
+        "specificCode": "CA01",
+        "codeTitle": "Bacterial pneumonia"
+      },
+      "inclusion": ["Community-acquired bacterial pneumonia", "Bronchopneumonia due to bacterial organism"],
+      "exclusion": ["Viral pneumonia (CA00)", "Pneumocystis pneumonia (1F23)"],
+      "alternatives": [
+        { "code": "CA00", "title": "Viral pneumonia", "baseScore": 0.38, "rationale": "Purulent sputum and dense lobar consolidation favor bacterial over viral etiology." },
+        { "code": "CA40", "title": "Acute bronchitis", "baseScore": 0.22, "rationale": "Alveolar consolidation confirmed by radiograph exceeds uncomplicated tracheobronchitis." },
+        { "code": "CA0Z", "title": "Pneumonia, unspecified", "baseScore": 0.15, "rationale": "Use when clinical presentation lacks definitive clinical consolidation signs." }
+      ]
+    },
+    "5A11": {
+      "code": "5A11",
+      "title": "Type 2 diabetes mellitus",
+      "definition": "A chronic metabolic disorder characterized by persistent hyperglycemia resulting from insulin resistance coupled with defect in pancreatic beta-cell insulin secretion.",
+      "hierarchy": {
+        "chapter": "05 Endocrine, nutritional or metabolic diseases",
+        "block": "Diabetes mellitus (5A10-5A14)",
+        "category": "Type 2 diabetes mellitus (5A11)",
+        "specificCode": "5A11",
+        "codeTitle": "Type 2 diabetes mellitus"
+      },
+      "inclusion": ["Non-insulin-dependent diabetes", "Adult-onset diabetes"],
+      "exclusion": ["Type 1 diabetes mellitus (5A10)", "Gestational diabetes mellitus (JA63)"],
+      "alternatives": [
+        { "code": "8C01", "title": "Diabetic polyneuropathy", "baseScore": 0.82, "rationale": "Microvascular target organ involvement secondary to chronic diabetes." },
+        { "code": "GB61", "title": "Diabetic nephropathy", "baseScore": 0.76, "rationale": "Elevated urinary albumin-to-creatinine ratio reflects glomerular damage." },
+        { "code": "5A10", "title": "Type 1 diabetes mellitus", "baseScore": 0.18, "rationale": "Adult onset, metabolic phenotype, and absence of acute ketoacidosis favor Type 2." }
+      ]
+    },
+    "CA23": {
+      "code": "CA23",
+      "title": "Asthma",
+      "definition": "A chronic inflammatory disorder of the airways in which many cells and cellular elements play a role, characterized by recurrent episodes of wheezing, breathlessness, chest tightness, and coughing, with variable expiratory airflow limitation.",
+      "hierarchy": {
+        "chapter": "12 Diseases of the respiratory system",
+        "block": "Diseases of the respiratory tract (CA20-CA2Z)",
+        "category": "Asthma (CA23)",
+        "specificCode": "CA23",
+        "codeTitle": "Asthma"
+      },
+      "inclusion": ["Bronchial asthma", "Allergic and extrinsic asthma", "Acute exacerbation of asthma"],
+      "exclusion": ["Chronic obstructive pulmonary disease (CA22)", "Wheezing in infants (MD32)"],
+      "alternatives": [
+        { "code": "CA23.0", "title": "Allergic asthma", "baseScore": 0.84, "rationale": "Seasonal allergen trigger corroborates extrinsic allergic subtype." },
+        { "code": "CA22", "title": "Chronic obstructive pulmonary disease", "baseScore": 0.28, "rationale": "Young age, episodic reversibility, and lack of heavy smoking history rule out COPD." },
+        { "code": "CA40", "title": "Acute bronchitis", "baseScore": 0.20, "rationale": "Absence of purulent sputum or systemic fever distinguishes from bronchitis." }
+      ]
+    },
+    "8C01": {
+      "code": "8C01",
+      "title": "Diabetic polyneuropathy",
+      "definition": "Distal symmetrical sensorimotor polyneuropathy secondary to diabetes mellitus, characterized by bilateral sensory deficit in a stocking-glove distribution.",
+      "hierarchy": {
+        "chapter": "08 Diseases of the nervous system",
+        "block": "Polyneuropathies (8C00-8C0Z)",
+        "category": "Diabetic neurological disorders (8C01)",
+        "specificCode": "8C01",
+        "codeTitle": "Diabetic polyneuropathy"
+      },
+      "inclusion": ["Diabetic symmetrical peripheral neuropathy"],
+      "exclusion": ["Guillain-Barré syndrome (8C00)"],
+      "alternatives": [
+        { "code": "5A11", "title": "Type 2 diabetes mellitus", "baseScore": 0.90, "rationale": "Primary underlying metabolic disease driving neuropathy." }
+      ]
+    },
+    "GB61": {
+      "code": "GB61",
+      "title": "Diabetic nephropathy",
+      "definition": "Renal microvascular disease attributable to chronic diabetes mellitus, manifested by persistent albuminuria and progressive glomerular filtration decline.",
+      "hierarchy": {
+        "chapter": "16 Diseases of the genitourinary system",
+        "block": "Glomerular disorders (GB40-GB6Z)",
+        "category": "Diabetic nephropathy (GB61)",
+        "specificCode": "GB61",
+        "codeTitle": "Diabetic nephropathy"
+      },
+      "inclusion": ["Diabetic glomerulosclerosis", "Diabetic microalbuminuria"],
+      "exclusion": ["Hypertensive nephrosclerosis (BA04)"],
+      "alternatives": [
+        { "code": "5A11", "title": "Type 2 diabetes mellitus", "baseScore": 0.88, "rationale": "Causative glycemic condition." }
+      ]
+    }
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "icd11-ca01",
+    "title": "WHO ICD-11 CA01 Bacterial pneumonia",
+    "text": "Bacterial pneumonia is an acute infection of the lung parenchyma caused by pathogenic bacteria. Diagnostic criteria require acute lower respiratory symptoms (persistent cough, purulent sputum, dyspnoea), fever (pyrexia), and physical auscultatory signs of consolidation such as localized crackles (rales) and bronchial breath sounds. When radiographic imaging is performed, focal alveolar consolidation or infiltrates in one or more lobes corroborate diagnosis.",
+    "source": "WHO ICD-11 MMS Release (Section 12: Diseases of the respiratory system)",
+    "sourceType": "WHO ICD-11",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "pmc-idsa-cap",
+    "title": "IDSA/ATS Clinical Practice Guideline for Community-Acquired Pneumonia",
+    "text": "Diagnostic confirmation of community-acquired bacterial pneumonia requires acute lower respiratory tract symptoms combined with new radiographic infiltrate or focal lobar consolidation. Auscultatory crackles and bronchial breath sounds localized to an anatomical zone strongly correlate with alveolar fluid filling. Prompt initiation of empirical antimicrobial therapy within 4 to 6 hours of presentation significantly reduces 30-day mortality in hospitalized patients.",
+    "source": "ATS/IDSA Consensus Guidelines & PubMed Central PMC6814320",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "cochrane-cap-abx",
+    "title": "Cochrane Systematic Review: Empirical Antibiotics for Community-Acquired Pneumonia",
+    "text": "In patients presenting with symptomatic acute pneumonia and radiographic consolidation, initiation of empirical broad-spectrum antibiotic regimens prior to the receipt of finalized microbiological culture results is standard clinical care. Delaying antibiotic treatment while awaiting blood or sputum cultures is associated with increased clinical deterioration and prolonged hospital stay.",
+    "source": "Cochrane Database of Systematic Reviews (CD004407)",
+    "sourceType": "Cochrane Library",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "pmc-legionella-dx",
+    "title": "Diagnostic Protocol and Microbiological Confirmation of Legionella Pneumophila",
+    "text": "Definitive diagnosis of Legionella pneumophila pneumonia cannot be confirmed on clinical presentation or standard sputum gram stain alone. Definitive pathogen assignment requires microbiological isolation on buffered charcoal yeast extract (BCYE) agar, positive urinary antigen enzyme immunoassay (detecting Legionella serogroup 1), or validated polymerase chain reaction (PCR). When cultures remain pending, diagnosis should be coded to bacterial pneumonia unspecified.",
+    "source": "Clinical Infectious Diseases & PubMed PMC7107821",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "pmc-oxygen-escalation",
+    "title": "ATS Oxygenation Escalation Protocol for Hypoxemic Respiratory Distress",
+    "text": "Patients presenting with mild hypoxemia (SpO2 90% to 92% on ambient room air) and moderate tachypnea (respiratory rate 20 to 24 bpm) without acute ventilatory failure or severe respiratory acidosis should receive low-flow supplemental oxygen via nasal cannula targeting SpO2 between 94% and 98%. Immediate endotracheal mechanical ventilation is not indicated in the absence of severe exhaustion, altered mental status, or hemodynamic collapse.",
+    "source": "American Thoracic Society Clinical Guideline PMC6543291",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "icd11-ca00",
+    "title": "WHO ICD-11 CA00 Viral pneumonia",
+    "text": "Viral pneumonia is an infection of the pulmonary tissue caused by viruses such as influenza, RSV, adenovirus, or SARS-CoV-2. It typically manifests with non-productive cough, constitutional myalgias, low-to-moderate fever, and bilateral diffuse interstitial reticular infiltrates on chest imaging rather than dense focal lobar consolidation.",
+    "source": "WHO ICD-11 MMS Release (CA00)",
+    "sourceType": "WHO ICD-11",
+    "category": "Respiratory",
+    "icdCode": "CA00"
+  },
+  {
+    "id": "icd11-ca40",
+    "title": "WHO ICD-11 CA40 Acute bronchitis",
+    "text": "Acute bronchitis is a transient self-limiting inflammation of the large airways (trachea and bronchi) presenting with persistent cough, with or without sputum production. It is differentiated from pneumonia by the absence of parenchymal lung involvement, absence of localized consolidation, and normal chest radiography.",
+    "source": "WHO ICD-11 MMS Release (CA40)",
+    "sourceType": "WHO ICD-11",
+    "category": "Respiratory",
+    "icdCode": "CA40"
+  },
+  {
+    "id": "icd11-5a11",
+    "title": "WHO ICD-11 5A11 Type 2 diabetes mellitus",
+    "text": "Type 2 diabetes mellitus is a chronic metabolic disorder characterized by persistent hyperglycemia resulting from insulin resistance coupled with progressive defect in pancreatic beta-cell insulin secretion. Diagnostic criteria include fasting plasma glucose 126 mg/dL (7.0 mmol/L) or greater, or glycated hemoglobin (HbA1c) 6.5% (48 mmol/mol) or greater on two separate occasions.",
+    "source": "WHO ICD-11 MMS Release (Section 05: Endocrine, nutritional or metabolic diseases)",
+    "sourceType": "WHO ICD-11",
+    "category": "Endocrine",
+    "icdCode": "5A11"
+  },
+  {
+    "id": "pmc-ada-criteria-2026",
+    "title": "ADA Standards of Medical Care in Diabetes: Diagnostic and Management Criteria",
+    "text": "Type 2 diabetes diagnosis is established with fasting plasma glucose >= 126 mg/dL, 2-hour post-prandial glucose >= 200 mg/dL during OGTT, or HbA1c >= 6.5%. Uncontrolled chronic hyperglycemia with HbA1c exceeding 9.0% drastically accelerates microvascular target organ injury including peripheral symmetric neuropathy, diabetic kidney disease, and retinopathy.",
+    "source": "American Diabetes Association (ADA) Guidelines & PubMed Central PMC8756012",
+    "sourceType": "PubMed Central",
+    "category": "Endocrine",
+    "icdCode": "5A11"
+  },
+  {
+    "id": "icd11-8c01",
+    "title": "WHO ICD-11 8C01 Diabetic polyneuropathy",
+    "text": "Diabetic polyneuropathy is a distal symmetrical sensorimotor polyneuropathy developing secondary to chronic diabetes mellitus. Clinical manifestations typically present in a stocking-glove distribution with burning paresthesias, hyperesthesia, nocturnal pain, and diminished perception to 10g Semmes-Weinstein monofilament tactile testing and vibration.",
+    "source": "WHO ICD-11 MMS Release (8C01 / 5A11)",
+    "sourceType": "WHO ICD-11",
+    "category": "Endocrine",
+    "icdCode": "8C01"
+  },
+  {
+    "id": "pmc-diabetic-neuropathy-monofilament",
+    "title": "Semmes-Weinstein Monofilament Examination for Diabetic Peripheral Neuropathy",
+    "text": "Annual clinical screening for distal symmetrical diabetic polyneuropathy requires 10-gram Semmes-Weinstein monofilament sensory testing across plantar surfaces of the great toe, third metatarsal, and fifth metatarsal. Loss of monofilament protective sensation in bilateral stocking distribution correlates with confirmed large-fiber sensory neuropathy and confers increased risk for diabetic ulceration.",
+    "source": "Diabetes Care / PubMed PMC5360284",
+    "sourceType": "PubMed Central",
+    "category": "Endocrine",
+    "icdCode": "8C01"
+  },
+  {
+    "id": "icd11-gb61",
+    "title": "WHO ICD-11 GB61 Diabetic nephropathy and microalbuminuria",
+    "text": "Diabetic nephropathy is chronic renal impairment attributable to microvascular injury from sustained diabetes mellitus. Early clinical detection relies on urine albumin-to-creatinine ratio (ACR) between 30 and 300 mg/g (moderately increased albuminuria / microalbuminuria) in a random spot urine specimen, confirmed in at least two consecutive tests over a 3- to 6-month period.",
+    "source": "WHO ICD-11 MMS Release (GB61 / 5A11)",
+    "sourceType": "WHO ICD-11",
+    "category": "Endocrine",
+    "icdCode": "GB61"
+  },
+  {
+    "id": "pmc-ada-nephropathy-screening",
+    "title": "Kidney Disease Screening in Patients with Type 2 Diabetes",
+    "text": "In patients with Type 2 diabetes, urinary albumin excretion should be assessed annually via spot urine albumin-to-creatinine ratio (UACR). A persistent UACR of 30 to 300 mg/g indicates microvascular glomerular damage prior to overt decline in estimated glomerular filtration rate (eGFR). Angiotensin-converting enzyme inhibitors (ACEi) or ARBs are indicated to retard progression.",
+    "source": "American Diabetes Association & Kidney Disease Improving Global Outcomes (KDIGO) PMC7215891",
+    "sourceType": "PubMed Central",
+    "category": "Endocrine",
+    "icdCode": "GB61"
+  },
+  {
+    "id": "icd11-ca23",
+    "title": "WHO ICD-11 CA23 Asthma",
+    "text": "Asthma is a chronic inflammatory disorder of the airways characterized by recurrent episodes of wheezing, shortness of breath (dyspnoea), chest tightness, and coughing, accompanied by variable expiratory airflow limitation. Symptoms are characteristically triggered by respiratory viral infections, exercise, or environmental allergen exposure.",
+    "source": "WHO ICD-11 MMS Release (Section 12: Diseases of the respiratory system)",
+    "sourceType": "WHO ICD-11",
+    "category": "Respiratory",
+    "icdCode": "CA23"
+  },
+  {
+    "id": "pmc-gina-acute-asthma",
+    "title": "Global Initiative for Asthma (GINA) Guidelines: Management of Acute Exacerbations",
+    "text": "Acute asthma exacerbations represent an acute worsening of respiratory symptoms with variable expiratory airflow obstruction. Severity stratification is determined by Peak Expiratory Flow (PEF) measurement; a PEF between 50% and 75% of personal best or predicted indicates moderate exacerbation, while PEF under 50% accompanied by inability to speak full sentences indicates severe exacerbation requiring immediate inhaled short-acting beta2-agonists and oral systemic corticosteroids.",
+    "source": "Global Initiative for Asthma (GINA 2026) & PubMed PMC8912401",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA23"
+  },
+  {
+    "id": "pmc-asthma-auscultation",
+    "title": "Auscultatory Characteristics of Bronchospasm in Acute Asthma Exacerbation",
+    "text": "Physical examination in acute asthma exacerbation demonstrates diffuse bilateral expiratory polyphonic high-pitched wheezes, prolonged expiratory phase, and accessory respiratory muscle use. The absence of fever and lack of focal unilateral crackles or planar consolidation on auscultation aids in differentiating uncomplicated asthma exacerbation from bacterial pneumonia.",
+    "source": "Journal of Allergy and Clinical Immunology & PubMed PMC6789421",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA23"
+  },
+  {
+    "id": "icd11-ca22",
+    "title": "WHO ICD-11 CA22 Chronic obstructive pulmonary disease",
+    "text": "Chronic obstructive pulmonary disease (COPD) is characterized by persistent, usually progressive, airflow limitation caused by significant exposure to noxious particles or gases. It differs from asthma by its persistent non-reversible airflow obstruction on post-bronchodilator spirometry (FEV1/FVC < 0.70) and primary association with long-term cigarette smoking.",
+    "source": "WHO ICD-11 MMS Release (CA22)",
+    "sourceType": "WHO ICD-11",
+    "category": "Respiratory",
+    "icdCode": "CA22"
+  },
+  {
+    "id": "pmc-respiratory-exam-jama",
+    "title": "Diagnostic Accuracy of the Physical Examination in Pneumonia (JAMA Rational Clinical Exam)",
+    "text": "In adults presenting with cough and fever, auscultatory findings including localized bronchial breath sounds (likelihood ratio LR 3.3) and unilateral late inspiratory crackles (LR 2.3) significantly increase the probability of community-acquired pneumonia. Normal vital signs (heart rate < 100, respiratory rate < 20, temperature < 37.8°C) significantly decrease the likelihood of consolidated pneumonia.",
+    "source": "JAMA Rational Clinical Examination & PubMed PMC7122144",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "icd11-ba41",
+    "title": "WHO ICD-11 BA41 Acute coronary syndrome / Myocardial infarction",
+    "text": "Acute coronary syndrome encompasses clinical conditions ranging from unstable angina to ST-segment elevation myocardial infarction (STEMI). Symptoms include substernal chest pressure radiating to the left arm, jaw, or neck, diaphoresis, and dyspnea, accompanied by elevated cardiac biomarkers (cardiac troponin I or T) or diagnostic electrocardiographic changes.",
+    "source": "WHO ICD-11 MMS Release (BA41)",
+    "sourceType": "WHO ICD-11",
+    "category": "Cardiovascular",
+    "icdCode": "BA41"
+  },
+  {
+    "id": "icd11-bd10",
+    "title": "WHO ICD-11 BD10 Heart failure",
+    "text": "Heart failure is a complex clinical syndrome resulting from structural or functional impairment of ventricular filling or ejection of blood. Cardinal signs and symptoms include dyspnoea on exertion, orthopnoea, paroxysmal nocturnal dyspnoea, peripheral pitting pedal oedema, and elevated jugular venous pressure.",
+    "source": "WHO ICD-11 MMS Release (BD10)",
+    "sourceType": "WHO ICD-11",
+    "category": "Cardiovascular",
+    "icdCode": "BD10"
+  },
+  {
+    "id": "pmc-curb65-pneumonia",
+    "title": "CURB-65 Score for Pneumonia Severity Stratification",
+    "text": "The CURB-65 severity score stratifies 30-day mortality risk in community-acquired pneumonia based on five predictors: Confusion, Blood Urea Nitrogen > 19 mg/dL, Respiratory rate >= 30 bpm, systolic BP < 90 mmHg or diastolic <= 60 mmHg, and Age >= 65 years. Patients with scores 0 to 1 are suitable for outpatient care, while scores 2 or higher warrant hospitalization.",
+    "source": "Thorax & PubMed Central PMC2117540",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA01"
+  },
+  {
+    "id": "pmc-hypoglycemia-metabolic",
+    "title": "Clinical Presentation and Management of Hypoglycemia in Treated Diabetes",
+    "text": "Iatrogenic hypoglycemia is a common acute complication in diabetes patients treated with sulfonylureas or insulin. Neuroglycopenic and autonomic symptoms include diaphoresis, palpitations, tremor, hunger, confusion, and dizziness when blood glucose drops below 70 mg/dL (3.9 mmol/L). Treatment requires prompt administration of rapid-acting oral carbohydrates or parenteral glucagon.",
+    "source": "Endocrine Reviews & PubMed PMC5489211",
+    "sourceType": "PubMed Central",
+    "category": "Endocrine",
+    "icdCode": "5A11"
+  },
+  {
+    "id": "icd11-1b10",
+    "title": "WHO ICD-11 1B10 Tuberculosis of the respiratory system",
+    "text": "Tuberculosis of the respiratory system is caused by Mycobacterium tuberculosis complex. Typical symptoms include chronic persistent cough lasting greater than 2 to 3 weeks, hemoptysis, low-grade fever, night sweats, and unexplained weight loss. Diagnosis is corroborated by acid-fast bacilli sputum microscopy, GeneXpert MTB/RIF assay, or mycobacterial culture.",
+    "source": "WHO ICD-11 MMS Release (1B10)",
+    "sourceType": "WHO ICD-11",
+    "category": "Infectious",
+    "icdCode": "1B10"
+  },
+  {
+    "id": "pmc-copd-vs-asthma",
+    "title": "Differential Diagnosis and Overlap between Asthma and Chronic Obstructive Pulmonary Disease",
+    "text": "Differentiating asthma from COPD in clinical practice hinges on onset age, smoking exposure history, and variability of airway obstruction. Asthma is distinguished by early-onset symptoms, atopic history, normal spirometry between episodes, and marked bronchodilator reversibility (> 12% and > 200 mL increase in FEV1), whereas COPD exhibits persistent post-bronchodilator airflow limitation.",
+    "source": "American Journal of Respiratory and Critical Care Medicine PMC6123490",
+    "sourceType": "PubMed Central",
+    "category": "Respiratory",
+    "icdCode": "CA23"
+  }
+]

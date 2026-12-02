@@ -1,0 +1,154 @@
+# code|title|synonyms separated by ;
+# Curated OFFLINE fallback list of common ICD-11 MMS categories. The live WHO / NLM lookup is preferred
+# whenever it is reachable; always validate codes at https://icd.who.int/browse/2024-01/mms/en
+1A00|Cholera|cholera;vibrio cholerae infection
+1A07|Typhoid fever|typhoid;enteric fever;salmonella typhi infection
+1B10.0|Tuberculosis of lung|pulmonary tuberculosis;pulmonary tb;lung tuberculosis;tb;tuberculosis
+1D01|Bacterial meningitis|meningitis;bacterial meningitis;meningococcal meningitis
+1D20|Dengue|dengue fever;dengue;dengue haemorrhagic fever;dengue hemorrhagic fever
+1E30|Influenza|flu;influenza;seasonal influenza;influenza like illness
+1E50.0|Acute hepatitis A|hepatitis a;acute hepatitis a
+1E51.0|Chronic hepatitis B|hepatitis b;chronic hepatitis b;hbv infection
+1E51.1|Chronic hepatitis C|hepatitis c;chronic hepatitis c;hcv infection
+1E90|Varicella|chickenpox;chicken pox;varicella
+1E91|Herpes zoster|shingles;zoster;herpes zoster
+1F03|Measles|measles;rubeola
+1F40|Malaria due to Plasmodium falciparum|falciparum malaria;plasmodium falciparum malaria;malaria
+1F41|Malaria due to Plasmodium vivax|vivax malaria;plasmodium vivax malaria
+1G04|Scabies|scabies;sarcoptes scabiei infestation
+1G40|Sepsis without septic shock|sepsis;septicaemia;septicemia;bacteraemia with sepsis
+1G41|Sepsis with septic shock|septic shock
+RA01.0|COVID-19, virus identified|covid 19;covid-19;covid;sars-cov-2 infection;coronavirus disease 2019;coronavirus disease
+2A00|Malignant neoplasms of brain|glioblastoma;brain tumor;brain tumour;brain cancer;glioma
+2B72|Malignant neoplasm of stomach|stomach cancer;gastric cancer;gastric carcinoma
+2B90|Malignant neoplasms of colon|colon cancer;colorectal cancer;colon carcinoma;bowel cancer
+2B92|Malignant neoplasm of rectum|rectal cancer;rectal carcinoma
+2C10|Malignant neoplasms of pancreas|pancreatic cancer;pancreatic adenocarcinoma;carcinoma of pancreas
+2C25|Malignant neoplasms of bronchus or lung|lung cancer;lung carcinoma;non small cell lung cancer;nsclc;small cell lung cancer;bronchogenic carcinoma
+2C30|Melanoma of skin|melanoma;skin melanoma;malignant melanoma
+2C60|Malignant neoplasm of breast|breast cancer;breast carcinoma;carcinoma of breast
+2C73|Malignant neoplasm of ovary|ovarian cancer;ovarian carcinoma
+2C76|Malignant neoplasm of endometrium|endometrial cancer;uterine cancer;endometrial carcinoma
+2C77|Malignant neoplasm of cervix uteri|cervical cancer;cervical carcinoma;carcinoma of cervix
+2C82|Malignant neoplasm of prostate|prostate cancer;prostatic adenocarcinoma;carcinoma of prostate
+2E86|Leiomyoma of uterus|uterine fibroid;uterine fibroids;fibroid uterus;uterine leiomyoma
+3A00|Iron deficiency anaemia|iron deficiency anemia;iron deficiency anaemia;ida;anemia due to iron deficiency
+3A50|Thalassaemia|thalassemia;thalassaemia;beta thalassemia
+3A51|Sickle cell disorders|sickle cell disease;sickle cell anemia;sickle cell disorder
+3A9Z|Anaemia, unspecified|anemia;anaemia;low haemoglobin;low hemoglobin
+4A40|Systemic lupus erythematosus|lupus;sle;systemic lupus
+4A84|Anaphylaxis|anaphylaxis;anaphylactic reaction;anaphylactic shock
+4A85|Food allergy|food allergy;peanut allergy
+5A00|Hypothyroidism|hypothyroid;hypothyroidism;underactive thyroid;raised tsh
+5A02|Thyrotoxicosis|hyperthyroidism;thyrotoxicosis;graves disease;overactive thyroid;suppressed tsh
+5A10|Type 1 diabetes mellitus|type 1 diabetes;t1dm;insulin dependent diabetes;juvenile diabetes
+5A14|Diabetes mellitus, unspecified|diabetes;diabetes mellitus;dm
+5A44|Metabolic syndrome|metabolic syndrome;insulin resistance syndrome
+5A70|Cushing syndrome|cushing syndrome;cushings syndrome;hypercortisolism
+5A74|Primary adrenocortical insufficiency|addison disease;addisons disease;adrenal insufficiency
+5A80.1|Polycystic ovary syndrome|pcos;polycystic ovary syndrome;polycystic ovarian syndrome
+5B57|Vitamin D deficiency|vitamin d deficiency;low vitamin d;rickets
+5B80|Overweight|overweight
+5B81|Obesity|obesity;obese;morbid obesity;bmi over 30
+5C70|Dehydration|dehydration;volume depletion
+5C80|Hyperlipidaemia|hyperlipidemia;hyperlipidaemia;dyslipidemia;dyslipidaemia;hypercholesterolemia;high cholesterol;raised cholesterol
+6A02|Autism spectrum disorder|autism;autism spectrum disorder;asd
+6A05|Attention deficit hyperactivity disorder|adhd;attention deficit hyperactivity disorder;attention deficit disorder
+6A20|Schizophrenia|schizophrenia;psychosis
+6A60|Bipolar type I disorder|bipolar disorder;bipolar i disorder;bipolar type 1;manic depression
+6A61|Bipolar type II disorder|bipolar ii disorder;bipolar type 2
+6A70|Single episode depressive disorder|depression;major depression;major depressive disorder;depressive episode;mdd
+6A71|Recurrent depressive disorder|recurrent depression;recurrent depressive disorder
+6B00|Generalised anxiety disorder|generalized anxiety disorder;gad;anxiety disorder;anxiety
+6B01|Panic disorder|panic disorder;panic attacks
+6B20|Obsessive-compulsive disorder|ocd;obsessive compulsive disorder
+6B40|Post traumatic stress disorder|ptsd;post traumatic stress disorder;posttraumatic stress disorder
+6C40.2|Alcohol dependence|alcohol dependence;alcohol use disorder;alcoholism;alcohol abuse
+6D80|Dementia due to Alzheimer disease|alzheimer dementia;dementia due to alzheimer disease;dementia
+7A00|Chronic insomnia|insomnia;chronic insomnia;sleeplessness
+7A41|Obstructive sleep apnoea|obstructive sleep apnea;obstructive sleep apnoea;osa;sleep apnea;sleep apnoea
+8A00|Parkinson disease|parkinson disease;parkinsons disease;parkinson's disease;parkinsonism
+8A20|Alzheimer disease|alzheimer disease;alzheimers disease;alzheimer's disease
+8A40|Multiple sclerosis|multiple sclerosis;ms
+8A6Z|Epilepsy or seizures, unspecified|epilepsy;seizure disorder;seizures;convulsions;seizure
+8A80|Migraine|migraine;migraine headache;migraine with aura
+8A81|Tension-type headache|tension headache;tension type headache
+8B00|Intracerebral haemorrhage|intracerebral hemorrhage;intracerebral haemorrhage;haemorrhagic stroke;hemorrhagic stroke;brain haemorrhage;brain hemorrhage
+8B01|Subarachnoid haemorrhage|subarachnoid hemorrhage;subarachnoid haemorrhage;sah
+8B10|Transient ischaemic attack|tia;transient ischemic attack;transient ischaemic attack;mini stroke
+8B11|Cerebral ischaemic stroke|ischemic stroke;ischaemic stroke;cerebral infarction;stroke;cva;cerebrovascular accident;cerebral infarct
+8C0Z|Polyneuropathy, unspecified|peripheral neuropathy;polyneuropathy;neuropathy
+8C10|Carpal tunnel syndrome|carpal tunnel syndrome;carpal tunnel
+9A60|Conjunctivitis|conjunctivitis;pink eye;red eye
+9B10|Cataract|cataract;lens opacity
+9C61|Primary open-angle glaucoma|glaucoma;primary open angle glaucoma;raised intraocular pressure
+AB00|Acute otitis media|acute otitis media;otitis media;middle ear infection;ear infection
+AB56|Tinnitus|tinnitus;ringing in ears
+BA00|Essential hypertension|hypertension;high blood pressure;essential hypertension;htn;raised blood pressure;elevated blood pressure
+BA20|Hypotension|hypotension;low blood pressure
+BA40|Angina pectoris|angina;angina pectoris;stable angina;exertional chest pain
+BA41|Acute myocardial infarction|myocardial infarction;heart attack;mi;stemi;nstemi;st elevation myocardial infarction;acute coronary syndrome
+BA80|Chronic ischaemic heart disease|coronary artery disease;ischemic heart disease;ischaemic heart disease;cad;coronary heart disease
+BB00|Pulmonary embolism|pulmonary embolism;pe;pulmonary thromboembolism
+BC43|Cardiomyopathy|cardiomyopathy;dilated cardiomyopathy;hypertrophic cardiomyopathy
+BC81|Atrial fibrillation|atrial fibrillation;af;afib;a fib
+BD10|Heart failure|heart failure;congestive heart failure;chf;cardiac failure;hf
+BD40|Atherosclerosis of arteries of extremities|peripheral arterial disease;peripheral artery disease;pad;intermittent claudication
+BD71|Deep vein thrombosis|deep vein thrombosis;dvt;deep venous thrombosis
+BD74|Varicose veins of lower limbs|varicose veins
+CA00|Viral pneumonia|viral pneumonia
+CA07|Acute sinusitis|sinusitis;acute sinusitis;rhinosinusitis
+CA08.0|Allergic rhinitis|allergic rhinitis;hay fever;seasonal allergic rhinitis
+CA0A|Acute tonsillitis|tonsillitis;acute tonsillitis;strep throat;sore throat with exudate
+CA42|Acute bronchitis|acute bronchitis;bronchitis;chest cold
+CA41|Acute bronchiolitis|bronchiolitis
+CA22|Chronic obstructive pulmonary disease|copd;chronic obstructive pulmonary disease;chronic obstructive lung disease;emphysema;chronic bronchitis
+CA24|Bronchiectasis|bronchiectasis
+CB27|Pleural effusion|pleural effusion;fluid in lung
+DA22|Gastro-oesophageal reflux disease|gerd;gord;gastroesophageal reflux disease;gastro oesophageal reflux disease;acid reflux;reflux disease
+DA42|Gastritis|gastritis
+DA60|Gastric ulcer|gastric ulcer;stomach ulcer;peptic ulcer;peptic ulcer disease
+DA63|Duodenal ulcer|duodenal ulcer
+DB10|Acute appendicitis|appendicitis;acute appendicitis
+DB92|Non-alcoholic fatty liver disease|fatty liver;nafld;non alcoholic fatty liver disease;masld;hepatic steatosis
+DB93|Cirrhosis of liver|cirrhosis;liver cirrhosis;cirrhosis of liver
+DC11|Cholelithiasis|gallstones;cholelithiasis;gall stones;biliary colic
+DC12|Cholecystitis|cholecystitis;acute cholecystitis
+DC31|Acute pancreatitis|acute pancreatitis;pancreatitis
+DD51|Inguinal hernia|inguinal hernia;hernia
+DD70|Crohn disease|crohn disease;crohns disease;crohn's disease
+DD71|Ulcerative colitis|ulcerative colitis;uc
+DD91.0|Irritable bowel syndrome|irritable bowel syndrome;ibs
+DD91.1|Functional constipation|constipation;chronic constipation
+DD93|Haemorrhoids|hemorrhoids;haemorrhoids;piles
+EA80|Atopic eczema|atopic dermatitis;eczema;atopic eczema
+EA90|Psoriasis|psoriasis;plaque psoriasis
+EB00|Urticaria|urticaria;hives
+ED63|Vitiligo|vitiligo
+ED80|Acne|acne;acne vulgaris
+FA00|Osteoarthritis|osteoarthritis;degenerative joint disease;oa;knee osteoarthritis
+FA20|Rheumatoid arthritis|rheumatoid arthritis;ra
+FA25|Gout|gout;acute gout;hyperuricemia with arthritis
+FA92.0|Ankylosing spondylitis|ankylosing spondylitis;axial spondyloarthritis
+FB83.1|Osteoporosis|osteoporosis;bone loss
+GA10|Endometriosis|endometriosis
+GA90|Benign prostatic hyperplasia|bph;benign prostatic hyperplasia;enlarged prostate;prostate enlargement
+GB60|Acute kidney failure|acute kidney injury;aki;acute renal failure;acute kidney failure
+GB70|Calculus of kidney|kidney stone;kidney stones;renal calculus;nephrolithiasis;renal colic
+GC08|Urinary tract infection, site not specified|uti;urinary tract infection;cystitis;dysuria with bacteriuria;lower urinary tract infection
+HA01.1|Erectile dysfunction|erectile dysfunction;impotence
+JA00|Spontaneous abortion|miscarriage;spontaneous abortion
+JA01|Ectopic pregnancy|ectopic pregnancy
+JA23|Gestational hypertension|gestational hypertension;pregnancy induced hypertension
+JA24|Pre-eclampsia|preeclampsia;pre-eclampsia
+JA60|Hyperemesis gravidarum|hyperemesis gravidarum;severe morning sickness
+JA63|Gestational diabetes mellitus|gestational diabetes;gdm
+MD12|Cough|cough
+MD30|Chest pain|chest pain;chest discomfort
+MG22|Fatigue|fatigue;tiredness;lethargy
+MG26|Fever of other and unknown origin|fever;pyrexia;fever of unknown origin;pyrexia of unknown origin;puo;fuo
+# Extra synonyms merged into entities that already exist in icd11_mms_snapshot.json
+CA01|Bacterial pneumonia|pneumonia;community acquired pneumonia;community-acquired pneumonia;cap;lobar pneumonia;bronchopneumonia;lower respiratory tract infection with consolidation
+5A11|Type 2 diabetes mellitus|type 2 diabetes;t2dm;dm2;type ii diabetes;niddm;adult onset diabetes
+CA23|Asthma|asthma;bronchial asthma;acute asthma;asthma exacerbation;acute exacerbation of asthma
+8C01|Diabetic polyneuropathy|diabetic neuropathy;diabetic peripheral neuropathy;diabetic polyneuropathy

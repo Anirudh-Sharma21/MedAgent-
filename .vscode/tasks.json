@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "MedAgent frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"MEDAGENT_RAG_final\\MEDAGENT_RAG FRAMEWORK",
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
